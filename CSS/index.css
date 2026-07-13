@@ -1,0 +1,855 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+}
+
+
+body{ 
+    background-color: #fbf8f3;
+    font-family:  "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+
+
+/*======NAV-HEADER=============================*/
+.nav-cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px 40px;
+    background-color: #fff8f2;
+    border-bottom: 1px solid #E2DCD0;
+}
+
+
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+
+.logo-simbolo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c25a3a;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #2b1e15;
+}
+
+
+
+
+
+.logo-nome{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #2b1e15;
+    letter-spacing: -.02em;
+}
+
+
+
+
+
+/*=============NAV-MENU================================*/
+.nav-menu ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+.nav-menu a{
+    text-decoration: none;
+    color: #8A7E73;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.nav-menu a:hover{
+    color:#2B2520;
+}
+
+
+/*================NAV-AUTH===================================*/
+
+.nav-auth{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.btn-entrar{
+    text-decoration: none;
+    color: #2b1e15;
+    font-weight: 600;
+    font-size: 17px;
+    transition: opacity 0.2s;
+}
+
+.btn-entrar:hover{
+    opacity: 0.8;
+}
+
+.btn-cadastrar{
+    text-decoration: none;
+    background-color:#c25a3a; 
+    color: #ffffff;
+    padding: 10px 8px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 2px 8px rgba(190, 90, 41, 0.15);
+}
+
+.btn-cadastrar:hover{
+    background-color: #a94a2d;
+}
+
+
+/*===========================MAIN PT1=======================*/
+
+
+.hero-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 60px 40px 20px 40px;
+    gap: 40px;
+}
+
+.hero-conteudo{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 40px;
+    gap: 28px;
+}
+
+
+
+.badge-doacoes{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #E6DFD5;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #8A7E73;
+    font-weight: 500;
+    background-color:rgba(255, 255, 255, 0.5);
+}
+
+
+.hero-conteudo h1{
+    font-size: 45px;
+    color:#2B2520;
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 0;
+}
+
+
+
+.texto-laranja-italico{
+    font-size: 47px;
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 700;
+    font-style: italic;
+    color:#c25a3a;
+    line-height: 1.6;
+    max-width: 490;
+    margin: 0;
+}
+
+
+
+.hero-texto{
+    font-size: 18px;
+    color: #2b1e15;
+    line-height: 1.6;
+    max-width: 490;
+    margin: 0;
+}
+
+
+.hero-btn-grupo{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+
+.btn-adotar{
+    display: inline-block;
+    text-decoration: none;
+    background-color:#c25a3a;
+    color: #ffffff;
+    padding: 16px 32px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.btn-adotar:hover{
+    background-color: #a94a2d;
+}
+
+
+.btn-apadrinhar{
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #2b1e15;
+    padding: 16px 32px;
+    border: 1px solid #E2DCD0;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+
+
+.btn-apadrinhar:hover{
+    background-color:#fff8f2;
+    border-color: #f2ebe0;
+}
+
+
+
+/*=================================MAINPT2=========================================*/
+
+.status-secao{
+    grid-column: 1/-1;
+    width:100%;
+    background-color: #fbf8f3;
+    padding: 35px 0;
+    margin-top:0;
+
+}
+
+
+.status-container{
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+    gap: 60px;
+}
+
+
+.status-item{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+.status-item h2{
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    font-size: 32px;
+    color: #2b1e15;
+    font-weight: 800;
+    margin: 0;
+    font-family: serif;
+}
+
+
+.status-item p{
+    font-size: 13px;
+    color: #2B2520;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/*========================ADOCAO==========================*/
+
+.adocao-secao{
+    width: 100%;
+    background-color: rgba(236,228,216,.6);
+    padding: 60px 0 20px 0;
+}
+
+
+.adocao-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+}
+
+
+.adocao-titulos{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 700px;
+}
+
+
+.adocao-badges{
+    font-size: 15px;
+    color: #c25a3a;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+
+.adocao-header h2{
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 38px;
+    color: #2b1e15;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+.btn-ver-todos{
+    text-decoration: none;
+    color: #2b1e15;
+    font-weight: 600;
+    font-size: 16px;
+    transition: opacity 0.2s;
+    white-space: nowrap;
+    padding-bottom: 6px;
+}
+
+
+.btn-ver-todos:hover{
+    color: #c25a3a;
+}
+
+
+
+/*==============================PASSOS==========================*/
+
+.passos-secao{
+    width: 100%;
+    background-color: #fbf8f3;
+    padding: 80px 0;
+}
+
+.passos-container{
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+}
+
+
+.passos-header{
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+}
+
+.passos-badges{
+    display: inline-block;
+    font-size: 13px;
+    color: #c25a3a;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+
+
+
+.passos-header h2{
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 38px;
+    color: #2b1e15;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+
+.passos-header p{
+    font-size: 17px;
+    color: #8A7E73;
+    line-height: 1.6;
+    font-weight: 400;
+    margin: 0;
+}
+
+
+
+.passos-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+.passo-card{
+    background-color: #ffffff;
+    border: 1px solid #E2DCD0;
+    border-radius: 24px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    box-shadow: 0 4px 12px rgba(36, 32, 27, 0.03);
+}
+
+
+.passo-icone{
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+
+.icone-azul{background-color: #f0f5f9;}
+.icone-laranja{background-color: #fff3f0;}
+.icone-rosa{background-color: #fff0f3;}
+
+
+
+.passo-card h3{
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 22px;
+    color: #2b1e15;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+.passo-card p{
+    font-size: 15px;
+    color: #8A7E73;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/*============================AJUDA===================*/
+
+.ajuda-secao{
+    width: 100%;
+    background-color: #c25a3a;
+    padding: 90px 0;
+}
+
+
+.ajuda-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+    gap: 80px;
+}
+
+
+
+.ajuda-conteudo{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.ajuda-badges{
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+.ajuda-conteudo h2{
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 42px;
+    color: #ffffff;
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 0;
+}
+
+
+.ajuda-conteudo h2 i{
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-weight: 700;
+}
+
+
+.ajuda-conteudo p{
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+.ajuda-card{
+    background-color: #b04f32;
+    border-radius: 28px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+
+.ajuda-card h3{
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+.ajuda-lista{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.ajuda-lista li{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+
+.lista-patinha{
+    font-size: 14px;
+    opacity: 0.7;
+    margin-top: 3px; 
+}
+
+
+.ajuda-lista p{
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+
+.ajuda-lista strong{
+    color: #ffffff;
+}
+
+
+.btn-apoiar{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #2b1e15;
+    padding: 16px 32px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+
+
+.btn-apoiar:hover{
+    background-color: #fff8f2;
+    transform: translateY(-2px);
+}
+
+
+/*======================CONTATO==============================*/
+
+.contato-secao{
+    width: 100%;
+    background-color: #fbf8f3;
+    padding: 90px 0;
+}
+
+
+.contato-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+
+
+
+.contato-infos{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.contato-badges{
+    font-size: 13px;
+    color: #c25a3a;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+
+
+.contato-infos h2{
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 42px;
+    color: #2b1e15;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0;
+}
+
+
+
+.contato-infos h2 i{
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    color: #c25a3a;
+}
+
+
+
+.contato-subtitulo{
+    font-size: 16px;
+    color: #2B2520;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+.contato-lista{
+    list-style: none;
+    padding: 0;
+    margin: 30px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+
+
+.contato-lista li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #2b1e15;
+}
+
+
+
+.contato-formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+
+.campo-grupo{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+
+.campo-grupo label{
+    font-size: 15px;
+    color: #2b1e15;
+    font-weight: 600;
+}
+
+
+
+
+
+.campo-grupo input,
+.campo-grupo textarea{
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #E2DCD0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    color: #2b1e15;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+
+
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus{
+    border-color: #c25a3a;
+}
+
+
+
+.campo-duplo{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 16px;
+}
+
+
+.ajuda-cep{
+    font-size: 13px;
+    color: #8A7E73;
+    margin: -8px 0 0;
+}
+
+
+
+.btn-enviar{
+    background-color: #c25a3a;
+    color: #ffffff;
+    border: none;
+    border-radius: 24px;
+    padding: 16px 32px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: flex-start;
+    box-shadow: 0 4px 12px rgba(190, 90, 41, 0.15);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+
+
+.btn-enviar:hover{
+    background-color: #a94a2d;
+    transform: translateY(-1px);
+}
+
+
+
+
+
+/*===========================FOOTER=====================*/
+
+.footer-principal{
+    width: 100%;
+    background-color: #fbf8f3;
+    border-top: 1px solid #E2DCD0;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+}
+
+.footer-logo-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo-simbolo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c25a3a;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 22px;
+    color: #2b1e15;
+}
+
+
+.logo-nome{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #2b1e15;
+    letter-spacing: -.02em;
+}
+
+
+.footer-copyright p{
+    font-size: 15px;
+    color: #8A7E73;
+    font-weight: 500;
+}
+
+
+.footer-links{
+    display: flex;
+    gap: 24px;
+}
+
+
+.footer-links a{
+    text-decoration: none;
+    color: #8A7E73;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s
+}
+
+
+.footer-links a:hover{
+    color: #2B2520;
+}

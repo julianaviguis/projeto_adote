@@ -1,0 +1,177 @@
+/*=================HEADER==================*/
+
+.nav-cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px 40px;
+    background-color: #fff8f2;
+    border-bottom: 1px solid #E2DCD0;
+}
+
+
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+
+.logo-simbolo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c25a3a;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #2b1e15;
+}
+
+
+
+
+
+.logo-nome{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #2b1e15;
+    letter-spacing: -.02em;
+}
+
+
+
+
+
+/*=============NAV-MENU================================*/
+.nav-menu ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+.nav-menu a{
+    text-decoration: none;
+    color: #8A7E73;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.nav-menu a:hover{
+    color:#2B2520;
+}
+
+
+/*================NAV-AUTH===================================*/
+
+.nav-auth{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.btn-entrar{
+    text-decoration: none;
+    color: #2b1e15;
+    font-weight: 600;
+    font-size: 17px;
+    transition: opacity 0.2s;
+}
+
+.btn-entrar:hover{
+    opacity: 0.8;
+}
+
+
+
+
+/*============================CADASTRO===========================*/
+.cadstro-secao{
+    width: 100%;
+    background-color:#fbf8f3;
+    border: 1px solid #E2DCD0;
+}
+/*================================FOOTER=======================*/
+
+
+
+.footer-principal{
+    width: 100%;
+    background-color: #fbf8f3;
+    border-top: 1px solid #E2DCD0;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+}
+
+.footer-logo-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo-simbolo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c25a3a;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 22px;
+    color: #2b1e15;
+}
+
+
+.logo-nome{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #2b1e15;
+    letter-spacing: -.02em;
+}
+
+
+.footer-copyright p{
+    font-size: 15px;
+    color: #8A7E73;
+    font-weight: 500;
+}
+
+
+.footer-links{
+    display: flex;
+    gap: 24px;
+}
+
+
+.footer-links a{
+    text-decoration: none;
+    color: #8A7E73;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s
+}
+
+
+.footer-links a:hover{
+    color: #2B2520;
+}
