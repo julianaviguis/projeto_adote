@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PetMatch</title>
     <link rel="stylesheet" href="../CSS/index.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <header>
         <div class="nav-cabecalho">
@@ -28,17 +31,17 @@
                     <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
-  
+
 
             <div class="nav-auth">
-                <a href="#" class="btn-entrar">Entrar</a>
-                <a href="#formulario-cep" class="btn-cadastrar">Cadastrar</a>
+                <a href="login2.html" class="btn-entrar">Entrar</a>
+                <a href="cadastro.html" class="btn-cadastrar">Cadastrar</a>
             </div>
 
-            
+
         </div>
     </header>
-    
+
 
 
     <main>
@@ -53,14 +56,18 @@
                     <h1>Adote um amigo, <br><span class="texto-laranja-italico">transforme uma vida.</span></h1>
 
                     <p class="hero-texto">
-                        Somos uma ONG dedicada ao resgate e à adoção responsável de cães e gatos. 
-                        Encontre seu novo melhor amigo — e dê a ele o lar que ele merece.   
+                        Somos uma ONG dedicada ao resgate e à adoção responsável de cães e gatos.
+                        Encontre seu novo melhor amigo — e dê a ele o lar que ele merece.
                     </p>
 
                     <div class="hero-btn-grupo">
                         <a href="#formulario-cep" class="btn-adotar">Quero adotar &rarr;</a>
                         <a href="#" class="btn-apadrinhar">❤️ Doar / Apadrinhar</a>
                     </div>
+                </div>
+
+                <div class="hero-imagem" id="destaque-pet">
+                    <img src="../assets/mel.jpg" alt="Mel" class="hero-foto">
                 </div>
 
 
@@ -89,17 +96,92 @@
         </section>
 
 
+
         <section class="adocao-secao">
             <div class="adocao-header">
-
                 <div class="adocao-titulos">
                     <span class="adocao-badges">DISPONÍVEIS PARA ADOÇÃO</span>
                     <h2>Alguém aqui está esperando por você</h2>
                 </div>
+                <a href="#" id="btn-ver-todos" class="btn-ver-todos">Ver todos &rarr;</a>
+            </div>
 
-                <a href="#" class="btn-ver-todos">Ver todos &rarr;</a>
+            <div class="carrossel-estrutura-lateral">
+                <button id="btn-anterior" class="btn-seta-lateral">&larr;</button>
+
+                <div id="container-pets" class="container-pets">
+                    <div class="carrossel-pista" id="carrossel-pista">
+
+                        <div class="card-pet">
+                            <div class="card-imagem-wrapper">
+                                <span class="tag-pet">Novo</span>
+                                <button class="btn-favorito">♡</button>
+                                <img src="../assets/theo.jpg" alt="Cãozinho Theo" class="imagem-pet">
+                            </div>
+                            <div class="card-info pet-info">
+                                <div class="pet-dados">
+                                    <h3 class="pet-nome">Theo</h3>
+                                    <span class="pet-especie">Cão · Vira-lata</span>
+                                </div>
+                                <span class="pet-idade">3 meses</span>
+                            </div>
+                        </div>
+
+                        <div class="card-pet">
+                            <div class="card-imagem-wrapper">
+                                <span class="tag-pet">Filhote</span>
+                                <button class="btn-favorito">♡</button>
+                                <img src="../assets/luna.jpg" alt="Gatinha Luna" class="imagem-pet">
+                            </div>
+                            <div class="card-info pet-info">
+                                <div class="pet-dados">
+                                    <h3 class="pet-nome">Luna</h3>
+                                    <span class="pet-especie">Gato · Siamês</span>
+                                </div>
+                                <span class="pet-idade">5 meses</span>
+                            </div>
+                        </div>
+
+                        <div class="card-pet">
+                            <div class="card-imagem-wrapper">
+                                <span class="tag-pet">Destaque</span>
+                                <button class="btn-favorito">♡</button>
+                                <img src="../assets/mel.jpg" alt="Cachorra Mel" class="imagem-pet">
+                            </div>
+                            <div class="card-info pet-info">
+                                <div class="pet-dados">
+                                    <h3 class="pet-nome">Mel</h3>
+                                    <span class="pet-especie">Cão · Golden</span>
+                                </div>
+                                <span class="pet-idade">6 anos</span>
+                            </div>
+                        </div>
+
+                        <div class="card-pet">
+                            <div class="card-imagem-wrapper">
+                                <span class="tag-pet">Filhote</span>
+                                <button class="btn-favorito">♡</button>
+                                <img src="../assets/pipoca.jpg" alt="Gatinho Pipoca"
+                                    class="imagem-pet">
+                            </div>
+                            <div class="card-info pet-info">
+                                <div class="pet-dados">
+                                    <h3 class="pet-nome">Pipoca</h3>
+                                    <span class="pet-especie">Gato · Preto e branco</span>
+                                </div>
+                                <span class="pet-idade">1 ano</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button id="btn-proximo" class="btn-seta-lateral">&rarr;</button>
             </div>
         </section>
+
+
+
 
 
         <section class="passos-secao" id="como-funciona">
@@ -107,9 +189,9 @@
 
                 <div class="passos-header">
                     <span class="passos-badges">COMO FUNCIONA</span>
-                    
+
                     <h2>Adotar é simples e cheio de cuidado.</h2>
-                    <p>Um processo transparente para garantir a felicidade - sua e doseu novo amigo.</p> 
+                    <p>Um processo transparente para garantir a felicidade - sua e doseu novo amigo.</p>
                 </div>
 
 
@@ -146,7 +228,8 @@
                 <div class="ajuda-conteudo">
                     <span class="ajuda-badges">SOBRE A PETMATCH</span>
                     <h2>Um lar não é um lugar. <br><i>É um sentimento.</i></h2>
-                    <p>Desde 2018, resgatamos animais em situação de abandono, oferecemos cuidados veterinários e conectamos cada um deles a famílias comprometidas com o bem-estar animal.</p>
+                    <p>Desde 2018, resgatamos animais em situação de abandono, oferecemos cuidados veterinários e
+                        conectamos cada um deles a famílias comprometidas com o bem-estar animal.</p>
                 </div>
 
 
@@ -156,7 +239,8 @@
                     <ul class="ajuda-lista">
                         <li>
                             <span class="lista-patinha">🐾</span>
-                            <p><strong>Apadrinhe um pet:</strong> contribua mensalmente com quem ainda espera um lar.</p>
+                            <p><strong>Apadrinhe um pet:</strong> contribua mensalmente com quem ainda espera um lar.
+                            </p>
                         </li>
 
                         <li>
@@ -189,7 +273,8 @@
                 <div class="contato-infos">
                     <span class="contato-badges">FALE COM A GENTE</span>
                     <h2>Vamos conversar com <i>adoção</i>.</h2>
-                    <p class="contato-subtitulo">Tem dúvidas, quer ser voluntário ou receber visita da equipe? Preencha o formulário - respondemos em até 48h.</p>
+                    <p class="contato-subtitulo">Tem dúvidas, quer ser voluntário ou receber visita da equipe? Preencha
+                        o formulário - respondemos em até 48h.</p>
 
                     <ul class="contato-lista">
                         <li><span>✉️</span> contato@petmatch.org</li>
@@ -267,10 +352,13 @@
 
 
     <script src="index.js"></script>
+    <script src="carrossel.js"></script>
+
 
 
 
 
 
 </body>
+
 </html>

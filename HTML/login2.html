@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/login2.css">
+    <title>PetMatch Login</title>
+</head>
+
+<body>
+
+    <div class="pagina-login">
+
+        <header class="topo-login">
+            <div class="logo-area">
+                <div class="logo-icone">🐾</div>
+                <span class="logo-texto">PetMatch</span>
+            </div>
+            <a href="cadastro.html" class="btn-topo-criar">Criar conta &rarr;</a>
+        </header>
+
+        <main class="conteudo-login">
+            <div class="cartao-login">
+                <span class="tag-login">ENTRAR</span>
+                <h1 class="titulo-login">Que bom te ver de novo!</h1>
+                <p class="subtitulo-login">Acesse sua conta para continuar mudando vidas.</p>
+
+                <form class="form-login">
+
+                    <div class="grupo-campo">
+                        <label for="email">E-mail</label>
+                        <div class="input-wrapper">
+                            <input type="email" id="email" placeholder="voce@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="senha">Senha</label>
+                        <div class="input-wrapper">
+                            <input type="password" id="senha" placeholder="Sua senha" required>
+                            <button type="button" class="btn-mostrar-senha">Mostrar</button>
+                        </div>
+                    </div>
+
+                    <div class="opcoes-login">
+                        <div class="grupo-checkbox">
+                            <input type="checkbox" id="lembrar" checked>
+                            <label for="lembrar">Lembrar de mim</label>
+                        </div>
+                        <a href="#" class="link-esqueceu">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="btn-submit-login">Entrar</button>
+
+                    <div class="divisor-ou">
+                        <span>ou entre com</span>
+                    </div>
+
+                    <div class="botoes-sociais">
+                        <button type="button" class="btn-social">
+                            <span class="marca-social vermelha"></span> Google
+                        </button>
+                        <button type="button" class="btn-social">
+                            <span class="marca-social azul"></span> Facebook
+                        </button>
+                    </div>
+
+                    <p class="rodape-cadastro">
+                        Ainda não tem conta? <a href="cadastro.html">Cadastre-se grátis</a>
+                    </p>
+
+                </form>
+            </div>
+        </main>
+    </div>
+
+
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

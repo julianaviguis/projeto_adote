@@ -1,7 +1,7 @@
 *{
     padding: 0;
     margin: 0;
-    box-sizing: 0;
+    box-sizing: border-box;
 }
 
 
@@ -23,6 +23,8 @@ body{
     padding: 20px 40px;
     background-color: #fff8f2;
     border-bottom: 1px solid #E2DCD0;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 
@@ -45,6 +47,7 @@ body{
     border-radius: 50%;
     font-size: 20px;
     color: #2b1e15;
+    flex-shrink: 0;
 }
 
 
@@ -68,6 +71,7 @@ body{
     display: flex;
     list-style: none;
     gap: 24px;
+    flex-wrap: wrap;
 }
 .nav-menu a{
     text-decoration: none;
@@ -88,6 +92,7 @@ body{
     display: flex;
     align-items: center;
     gap: 24px;
+    flex-shrink: 0;
 }
 
 .btn-entrar{
@@ -96,6 +101,7 @@ body{
     font-weight: 600;
     font-size: 17px;
     transition: opacity 0.2s;
+    white-space: nowrap;
 }
 
 .btn-entrar:hover{
@@ -106,11 +112,12 @@ body{
     text-decoration: none;
     background-color:#c25a3a; 
     color: #ffffff;
-    padding: 10px 8px;
+    padding: 10px 18px;
     border-radius: 25px;
     font-weight: 600;
     font-size: 15px;
     box-shadow: 0 2px 8px rgba(190, 90, 41, 0.15);
+    white-space: nowrap;
 }
 
 .btn-cadastrar:hover{
@@ -137,6 +144,7 @@ body{
     align-items: flex-start;
     margin: 40px;
     gap: 28px;
+    min-width: 0;
 }
 
 
@@ -172,7 +180,7 @@ body{
     font-style: italic;
     color:#c25a3a;
     line-height: 1.6;
-    max-width: 490;
+    max-width: 490px;
     margin: 0;
 }
 
@@ -182,7 +190,7 @@ body{
     font-size: 18px;
     color: #2b1e15;
     line-height: 1.6;
-    max-width: 490;
+    max-width: 490px;
     margin: 0;
 }
 
@@ -192,6 +200,7 @@ body{
     align-items: center;
     gap: 16px;
     margin-top: 8px;
+    flex-wrap: wrap;
 }
 
 
@@ -232,6 +241,47 @@ body{
     border-color: #f2ebe0;
 }
 
+
+/* ===== HERO IMAGEM (corrigido) =====
+   Bug 1: faltava min-width:0 aqui — sem isso, o grid reserva espaço
+   com base no tamanho intrínseco da imagem e ela estoura pra fora da tela.
+   Bug 2: box-shadow com "rgb(0,0,0,0,12)" é sintaxe inválida (vírgula a
+   mais). O certo é rgba(0,0,0,0.12).
+   Também: adicionei altura fixa pra imagem ficar do tamanho da coluna
+   de texto ao lado, e não maior. */
+.hero-imagem{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+.hero-foto{
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    display: block;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+@media(max-width:968px){
+    .hero-imagem{
+        order: -1;
+    }
+    .hero-foto{
+        height: 280px;
+    }
+}
 
 
 /*=================================MAINPT2=========================================*/
@@ -283,67 +333,218 @@ body{
 }
 
 /*========================ADOCAO==========================*/
-
-.adocao-secao{
-    width: 100%;
-    background-color: rgba(236,228,216,.6);
-    padding: 60px 0 20px 0;
+.adocao-secao {
+  padding: 60px 20px;
+  background-color: #f7f3ed;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
 }
 
-
-.adocao-header{
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    max-width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 0 40px;
+.adocao-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1200px;
+  margin: 0 auto 40px auto;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
-
-.adocao-titulos{
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    max-width: 700px;
+.adocao-titulos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-
-.adocao-badges{
-    font-size: 15px;
-    color: #c25a3a;
-    font-weight: 600;
-    letter-spacing: 1px;
+.adocao-badges {
+  color: #c9623b;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.5px;
 }
 
-
-
-.adocao-header h2{
-    font-family: "Fraunces", Georgia, serif;
-    font-size: 38px;
-    color: #2b1e15;
-    font-weight: 800;
-    margin: 0;
-    line-height: 1.2;
+.adocao-header h2 {
+  color: #2b1f1d;
+  font-size: 36px;
+  margin: 0;
+  font-family: 'Georgia', serif;
+  font-weight: 700;
 }
 
-
-.btn-ver-todos{
-    text-decoration: none;
-    color: #2b1e15;
-    font-weight: 600;
-    font-size: 16px;
-    transition: opacity 0.2s;
-    white-space: nowrap;
-    padding-bottom: 6px;
+.btn-ver-todos {
+  color: #2b1f1d;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  transition: color 0.3s ease;
 }
 
-
-.btn-ver-todos:hover{
-    color: #c25a3a;
+.btn-ver-todos:hover {
+  color: #c9623b;
 }
 
+.carrossel-estrutura-lateral {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.btn-seta-lateral {
+  background-color: #ffffff;
+  border: 1px solid #e1dbd5;
+  color: #2b1f1d;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.btn-seta-lateral:hover {
+  background-color: #c9623b;
+  color: #ffffff;
+  border-color: #c9623b;
+  transform: scale(1.08);
+}
+
+.container-pets {
+  width: 100%;
+  max-width: 960px;
+  overflow: hidden;
+  border-radius: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  background-color: #ffffff;
+}
+
+.carrossel-pista {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease-in-out;
+  width: 100%;
+  padding: 0;
+}
+
+.card-pet {
+  min-width: calc(50% - 10px);
+  flex-shrink: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .card-pet {
+    min-width: 100%;
+  }
+  .container-pets {
+    max-width: 450px;
+  }
+}
+
+.card-imagem-wrapper {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+}
+
+.imagem-pet {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.card-pet:hover .imagem-pet {
+  transform: scale(1.04);
+}
+
+.tag-pet {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #2b1f1d;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  z-index: 2;
+}
+
+.btn-favorito {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 22px;
+  color: #2b1f1d;
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.btn-favorito:hover {
+  transform: scale(1.1);
+  background-color: #ffffff;
+  color: #ff4d4d;
+}
+
+.pet-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 24px 32px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pet-dados {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  align-items: flex-start;
+}
+
+.pet-nome {
+  margin: 0;
+  font-size: 26px;
+  color: #2b1f1d;
+  font-family: 'Georgia', serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pet-especie {
+  color: #8c857f;
+  font-size: 14px;
+  margin: 0;
+}
+
+.pet-idade {
+  color: #8c857f;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  margin-bottom: 2px;
+}
 
 
 /*==============================PASSOS==========================*/
@@ -797,6 +998,8 @@ body{
     margin-left: auto;
     margin-right: auto;
     padding: 0 40px;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .footer-logo-container{
@@ -838,6 +1041,7 @@ body{
 .footer-links{
     display: flex;
     gap: 24px;
+    flex-wrap: wrap;
 }
 
 
@@ -852,4 +1056,127 @@ body{
 
 .footer-links a:hover{
     color: #2B2520;
+}
+
+
+
+
+
+/*===================RESPONSIVIDADE=====================*/
+
+@media (max-width: 968px) {
+
+  .hero-container{
+    grid-template-columns: 1fr;
+    padding: 40px 24px 20px 24px;
+  }
+
+  .hero-conteudo{
+    margin: 0;
+  }
+
+  .hero-conteudo h1,
+  .texto-laranja-italico{
+    font-size: 36px;
+  }
+
+  .ajuda-container,
+  .contato-container{
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .passos-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+@media (max-width: 640px) {
+ 
+  .nav-cabecalho{
+    padding: 16px 20px;
+    justify-content: center;
+    text-align: center;
+  }
+ 
+  .nav-menu ul{
+    justify-content: center;
+  }
+ 
+  .hero-conteudo h1,
+  .texto-laranja-italico{
+    font-size: 30px;
+    line-height: 1.25;
+  }
+ 
+  .hero-btn-grupo{
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+ 
+  .btn-adotar,
+  .btn-apadrinhar{
+    text-align: center;
+  }
+ 
+  .status-container{
+    gap: 30px;
+    padding: 0 20px;
+  }
+ 
+  .adocao-secao{
+    padding: 40px 16px;
+  }
+ 
+  .adocao-header h2{
+    font-size: 26px;
+  }
+ 
+  .carrossel-estrutura-lateral{
+    gap: 12px;
+  }
+ 
+  .btn-seta-lateral{
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+  }
+ 
+  .card-imagem-wrapper{
+    height: 260px;
+  }
+ 
+  .pet-info{
+    padding: 18px 20px;
+  }
+ 
+  .passos-container,
+  .ajuda-container,
+  .contato-container{
+    padding: 0 20px;
+  }
+ 
+  .passos-grid{
+    grid-template-columns: 1fr;
+  }
+ 
+  .ajuda-card{
+    padding: 28px;
+  }
+ 
+  .ajuda-conteudo h2,
+  .contato-infos h2{
+    font-size: 30px;
+  }
+ 
+  .campo-duplo{
+    grid-template-columns: 1fr;
+  }
+ 
+  .footer-container{
+    flex-direction: column;
+    text-align: center;
+  }
 }

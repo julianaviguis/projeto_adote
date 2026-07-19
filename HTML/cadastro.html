@@ -1,105 +1,158 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro PetMatch</title>
+    <title>PetMatch Cadastro</title>
     <link rel="stylesheet" href="../CSS/cadastro.css">
 </head>
+
 <body>
-    <header>
-        <div class="nav-cabecalho">
 
+    <div class="cadastro-secao">
 
-            <div class="logo-container">
+        <header class="cadastro-header">
+            <div class="logo-area">
                 <div class="logo-simbolo">🐾</div>
                 <span class="logo-nome">PetMatch</span>
             </div>
-
-            <nav class="nav-menu">
-                <ul>
-                    <li><a href="#adote">Adote</a></li>
-                    <li><a href="#como-funciona">Como Funciona</a></li>
-                    <li><a href="#sobre">Sobre a Ong</a></li>
-                    <li><a href="#como-ajudar">Como ajudar</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-  
-
-            <div class="nav-auth">
-                <a href="#" class="btn-entrar">Entrar</a>
-            </div>
-
-            
-        </div>
-    </header>
+            <a href="login2.html" class="btn-entrar">Já tenho conta &rarr;</a>
+        </header>
 
 
-    <main>
-        <section class="cadastro-secao">
-            <div class="cadastro-container">
+        <main class="conteudo-secao">
 
-                <div class="cadastro-conteudo">
-                    <div class="cadastro-badges">
-                        <span>JUNTE-SE A NÓS</span>
-                    </div>
-
-                    <h1>Comece a mudar uma história hoje.</h1>
-
-                    <p class="cadastro-texto">Crie sua conta em menos de um minuto e conheça pets prontos para o próximo capítulo da vida deles.</p>
-
-                    <a href="#" class="btn-voltar-site">&larr; Voltar para o site</a>
-                    
+            <section class="painel-info">
+                <div class="tag-badges">
+                    <span class="estrela">✦</span> Junte-se a nós
                 </div>
 
+                <h1 class="titulo-principal">
+                    Um cadastro, <br>
+                    <span class="texto-destaque">muitas vidas transformadas.</span>
+                </h1>
 
 
-                <form class="form-cadastro" id="cad-formulario">
+                <p class="subtitulo-principal">
+                    Crie sua conta gratuita e comece a acompanhar pets resgatados esperando por um lar.
+                </p>
 
-                    <h1>Crie sua conta</h1>
 
-                    <label for="nome">Nome</label>
-                    <input type="text" name="nome" id="nome" required>
 
-                    <label for="email">E-mail</label>
-                    <input type="email" name="email" id="email" required>
+                <ul class="lista-vantagens">
+                    <li>
+                        <span class="icone-vantagem icone-coracao">♥</span>
+                        <span>Favorite pets e receba alertas de novos amigos</span>
+                    </li>
 
-                    <label for="senha">Senha</label>
-                    <input type="password" name="senha" id="senha" required>
+                    <li>
+                        <span class="icone-vantagem icone-check">✓</span>
+                        <span>Processo de adoção mais rápido e seguro</span>
+                    </li>
 
-                    <button type="submit" class="btn-cadastrar">Criar conta</button>
 
-                    <p>Já tem cadastro?<a href="#">Entrar</a></p>
+                    <li>
+                        <span class="icone-vantagem icone-relogio">🕒</span>
+                        <span>Acompanhe resgates e apoie ONGs parceiras</span>
+                    </li>
+                </ul>
+            </section>
+
+
+
+
+            <section class="secao-formulario">
+                <span class="tag-formulario">CRIE SUA CONTA</span>
+                <h2 class="titulo-formulario">Bem-vindo à família PetMatch</h2>
+
+                <form class="form-cadastro">
+
+                    <div class="grupo-campo">
+                        <label for="nome" class="nome" id="nome-label">Nome Completo</label>
+                        <div class="input-wrapper">
+                            <input type="text" class="nome" id="nome-input" placeholder="Nome Completo" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="email" class="email" id="email-label">E-mail</label>
+                        <div class="input-wrapper">
+                            <input type="email" class="email" id="email-input" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="senha" class="senha" id="senha-label">Senha</label>
+                        <div class="input-wrapper">
+                            <input type="password" class="senha" id="senha-input" placeholder="8 caracteres" required>
+                            <button type="btn-mostrar" class="btn-mostrar-senha">Mostrar</button>
+                        </div>
+                    </div>
+
+                    <div class="grupo-checkbox">
+                        <input type="checkbox" id="termos" required>
+                        <label for="termos">
+                            Concordo com os <a href="#">Termos de uso</a> e a <a href="#">Política de privacidade</a> da
+                            PetMatch.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-submit-cadastro">Criar minha conta</button>
+
+                    <div class="opcoes">
+                        <span>ou continue com</span>
+                    </div>
+
+
+                    <div class="redes-socias">
+                        <button type="btn-social" class="btn-sociais">
+                            <span class="s-simbolo vermelho">G</span> Google
+                        </button>
+                        <button type="btn-social" class="btn-sociais">
+                            <span class="s-simbolo azul">f</span> Facebook
+                        </button>
+                    </div>
+
+                    <p class="rodape-entrar">
+                        Já tem conta? <a href="login2.html">Entrar</a>
+                    </p>
+
+
                 </form>
+            </section>
+        </main>
+
+    </div>
+
+
+
+
+    <footer class="footer-pagina">
+        <div class="footer-conteudo">
+            <div class="footer-logo">
+                <div class="footer-simbolo">🐾</div>
+                <span class="logo-footer">PetMatch</span>
             </div>
-        </section>
-    </main>
-
-
-
-
-    <footer class="footer-principal">
-        <div class="footer-container">
-
-            <div class="footer-logo-container">
-                <div class="logo-simbolo">🐾</div>
-                <span class="logo-nome">PetMatch</span>
-            </div>
-
-            <div class="footer-copyright">
-                <p>&copy PetMatch. Feito com ♥ por quem ama animais. </p>
-            </div>
-
-
-            <nav class="footer-links">
+            <p class="footer-texto">&copy; PetMatch. Feito com ♥ por quem ama animais.</p>
+            <div class="footer-links">
                 <a href="#">Instagram</a>
                 <a href="#">Contato</a>
                 <a href="#">Termos</a>
-            </nav>
-
+            </div>
         </div>
     </footer>
-    
+
+
+
+<script src="cadastro.js"></script>
+
+
+
 </body>
+
+
+
+
+
 </html>
